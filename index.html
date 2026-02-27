@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chair Designer — Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #111;
+            color: #e0e0e0;
+            line-height: 1.7;
+            padding: 40px 20px 60px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #888;
+            font-size: 0.95em;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 28px 32px;
+            margin-bottom: 24px;
+        }
+
+        .card h2 {
+            color: #e8a020;
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .card p {
+            margin-bottom: 14px;
+        }
+
+        .card p:last-child {
+            margin-bottom: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+
+        thead th {
+            text-align: left;
+            color: #888;
+            font-size: 0.8em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 8px 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        tbody td {
+            padding: 12px;
+            border-bottom: 1px solid #222;
+            vertical-align: top;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .badge-green {
+            background: #1a4a2a;
+            color: #4ade80;
+        }
+
+        .badge-blue {
+            background: #1a2a4a;
+            color: #60a5fa;
+        }
+
+        .badge-orange {
+            background: #4a3a1a;
+            color: #f59e0b;
+        }
+
+        .legend {
+            margin-top: 16px;
+            font-size: 0.9em;
+            color: #999;
+        }
+
+        .legend strong {
+            color: #ccc;
+        }
+
+        a {
+            color: #e8a020;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-info strong {
+            color: #ccc;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            color: #666;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Chair Designer — Last updated: February 27, 2026</p>
+
+    <div class="card">
+        <h2>Overview</h2>
+        <p>Chair Designer is an AI-powered furniture design app that lets you create, edit, and visualize chair designs in 2D and 3D. We are committed to protecting your privacy and collecting only the minimum data necessary to deliver this experience.</p>
+        <p>We use anonymous authentication — no email, password, or personal information is required to use the app. We do not track you across apps, do not sell or share your data with advertisers, and do not use any analytics or advertising SDKs.</p>
+    </div>
+
+    <div class="card">
+        <h2>Data We Collect</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Purpose</th>
+                    <th>Storage</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Anonymous user ID</td>
+                    <td>Linking your projects to your device</td>
+                    <td><span class="badge badge-blue">Server</span></td>
+                </tr>
+                <tr>
+                    <td>Generated images</td>
+                    <td>Storing your chair designs for access across sessions</td>
+                    <td><span class="badge badge-blue">Server</span></td>
+                </tr>
+                <tr>
+                    <td>3D model files</td>
+                    <td>Storing generated 3D models of your designs</td>
+                    <td><span class="badge badge-blue">Server</span></td>
+                </tr>
+                <tr>
+                    <td>Sketch files</td>
+                    <td>Storing generated line-art sketches of your designs</td>
+                    <td><span class="badge badge-blue">Server</span></td>
+                </tr>
+                <tr>
+                    <td>Text prompts</td>
+                    <td>Generating and editing chair designs via AI</td>
+                    <td><span class="badge badge-blue">Server</span></td>
+                </tr>
+                <tr>
+                    <td>Subscription status</td>
+                    <td>Managing premium features and credit balance</td>
+                    <td><span class="badge badge-blue">Server</span></td>
+                </tr>
+                <tr>
+                    <td>Device token</td>
+                    <td>Free trial eligibility (Apple DeviceCheck)</td>
+                    <td><span class="badge badge-orange">Apple only</span></td>
+                </tr>
+                <tr>
+                    <td>Pending generation state</td>
+                    <td>Resuming in-progress work after app restart</td>
+                    <td><span class="badge badge-green">Local</span></td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="legend"><strong>Local</strong> = stored on your device only. <strong>Server</strong> = stored in our secure database (Supabase) linked to your anonymous ID. <strong>Apple only</strong> = processed by Apple and never sent to our servers.</p>
+    </div>
+
+    <div class="card">
+        <h2>Third-Party Services</h2>
+        <p>When you use Chair Designer, the following services process your data:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Service</th>
+                    <th>Data Sent</th>
+                    <th>Purpose</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI</a></td>
+                    <td>Text prompts, reference images</td>
+                    <td>AI image generation and editing (gpt-image-1)</td>
+                </tr>
+                <tr>
+                    <td><a href="https://fal.ai/privacy" target="_blank">FAL</a></td>
+                    <td>Generated chair images</td>
+                    <td>3D model generation (Hunyuan 3D)</td>
+                </tr>
+                <tr>
+                    <td><a href="https://huggingface.co/privacy" target="_blank">Hugging Face</a></td>
+                    <td>Generated chair images</td>
+                    <td>Line-art sketch generation</td>
+                </tr>
+                <tr>
+                    <td><a href="https://supabase.com/privacy" target="_blank">Supabase</a></td>
+                    <td>Anonymous user ID, projects, images, models</td>
+                    <td>Backend database, authentication, file storage</td>
+                </tr>
+                <tr>
+                    <td>Apple (StoreKit &amp; DeviceCheck)</td>
+                    <td>Purchase transactions, device token</td>
+                    <td>Subscription management, free trial verification</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>We do not use any analytics, advertising, or crash-reporting SDKs. No data is shared with advertisers or data brokers.</p>
+    </div>
+
+    <div class="card">
+        <h2>Anonymous Authentication</h2>
+        <p>Chair Designer uses anonymous authentication provided by Supabase. When you first open the app, an anonymous account is created automatically — no email, password, name, or any personal information is required.</p>
+        <p>Your anonymous ID is used solely to link your chair design projects to your device. If you delete the app and reinstall, a new anonymous ID is created and your previous projects will no longer be accessible.</p>
+    </div>
+
+    <div class="card">
+        <h2>Data Retention</h2>
+        <p>Your chair design projects, generated images, 3D models, and sketches are stored on our server (Supabase) indefinitely so you can access them each time you open the app. This data is linked only to your anonymous user ID — not to any personal identifier.</p>
+        <p>Pending generation state (used to resume in-progress work after app restart) is stored locally on your device using standard iOS storage and is cleared once the generation completes.</p>
+    </div>
+
+    <div class="card">
+        <h2>Subscriptions</h2>
+        <p>In-app purchases and subscriptions are processed entirely through Apple's App Store. We do not collect or have access to your payment information. Subscription status is verified using Apple's StoreKit 2 framework and synced with our server to manage premium features and credit balances.</p>
+    </div>
+
+    <div class="card">
+        <h2>Children's Privacy</h2>
+        <p>Chair Designer is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us so we can take appropriate action.</p>
+    </div>
+
+    <div class="card">
+        <h2>Your Rights</h2>
+        <p>Since Chair Designer uses anonymous authentication, we do not hold any personally identifiable information. Your design projects can be removed by contacting us with your anonymous user ID (available in the app settings). You can also delete the app from your device to clear all local data.</p>
+        <p>If you have questions about your data or wish to exercise any privacy rights, please contact us.</p>
+    </div>
+
+    <div class="card">
+        <h2>Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated revision date. We encourage you to review this page periodically.</p>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>If you have any questions or concerns about this privacy policy, please reach out:</p>
+        <p class="contact-info"><strong>Developer:</strong> Ziya<br>
+        <strong>Email:</strong> <a href="mailto:ziya@pollensoftware.io">ziya@pollensoftware.io</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 Chair Designer. All rights reserved.
+    </footer>
+
+</body>
+</html>
